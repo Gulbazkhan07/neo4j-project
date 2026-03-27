@@ -1,0 +1,4 @@
+carrier_id,name,service_level,support_phone
+C-01,AusPost Health,standard,1800-111-001
+C-02,MediExpress,same_day,1800-111-002
+C-03,ColdChain Courier,temperature_controlled,1800-111-003

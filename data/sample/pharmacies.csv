@@ -1,0 +1,4 @@
+pharmacy_id,name,city,state,postal_code,pharmacy_type
+PH-01,CityCare Pharmacy,Melbourne,VIC,3000,retail
+PH-02,Bayview Pharmacy,Geelong,VIC,3220,retail
+PH-03,Regional Scripts Pharmacy,Ballarat,VIC,3350,fulfillment

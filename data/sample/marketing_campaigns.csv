@@ -1,0 +1,7 @@
+campaign_id,campaign_name,source,medium,ad_platform,ad_content,landing_path,click_id_type
+M-001,brand_search,google,cpc,google_ads,pain-relief-search,/prescriptions/refill,gclid
+M-002,telehealth_consult,google,cpc,google_ads,telehealth-generic,/prescriptions/refill,gclid
+M-003,winter_wellness,facebook,paid_social,facebook,carousel-retargeting,/prescriptions/refill,
+M-004,skin_health_awareness,instagram,paid_social,instagram,stories-creative-b,/consultations/book,
+M-005,repeat_script_refill,email,crm,email,refill-reminder,/services/chronic-care,
+M-006,(direct),direct,(none),direct,(not set),/services/telehealth,

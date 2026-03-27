@@ -1,0 +1,9 @@
+provider_id,full_name,specialty,provider_role,facility_id
+PR-1001,Liam Baker,Neurology,doctor,F-01
+PR-1002,James Wilson,Pulmonology,consultant,F-02
+PR-1003,Ethan Martin,Dermatology,nurse,F-03
+PR-1004,Henry Smith,Cardiology,doctor,F-04
+PR-1005,Noah Taylor,Neurology,consultant,F-01
+PR-1006,James King,Orthopedics,nurse,F-02
+PR-1007,Logan Johnson,Endocrinology,doctor,F-03
+PR-1008,Ella Martin,Cardiology,consultant,F-04
