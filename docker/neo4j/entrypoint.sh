@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # Start official Neo4j entrypoint in background.
-/docker-entrypoint.sh neo4j &
+/startup/docker-entrypoint.sh neo4j &
 neo4j_pid=$!
 
 password="${NEO4J_AUTH#*/}"

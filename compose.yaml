@@ -11,13 +11,12 @@ services:
       - .env
     environment:
       - NEO4J_server_directories_import=/var/lib/neo4j/import
-      - NEO4J_server_security_allow__csv__import__from__file__urls=true
       - NEO4J_dbms_security_procedures_unrestricted=apoc.*
       - NEO4J_dbms_security_procedures_allowlist=apoc.*
     volumes:
       - ./runtime/data:/data
       - ./runtime/logs:/logs
-      - ./data/sample:/var/lib/neo4j/import:ro
+      - ./data/sample:/var/lib/neo4j/import
       - ./cypher:/workspace/cypher:ro
       - ./tests:/workspace/tests:ro
     healthcheck:

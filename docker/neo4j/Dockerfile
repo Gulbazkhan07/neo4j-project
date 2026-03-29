@@ -8,5 +8,4 @@ RUN apt-get update \
 COPY docker/neo4j/entrypoint.sh /entrypoint-custom.sh
 RUN chmod +x /entrypoint-custom.sh
 
-USER neo4j
 ENTRYPOINT ["/entrypoint-custom.sh"]
